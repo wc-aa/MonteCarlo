@@ -1,0 +1,153 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+"""
+nvt_ideal_gas_pbc_dashboard.py:
+Real-time visualization of the NVT simulation and the
+cumulative calculation of the Radial Distribution Function g(r).
+"""
+
+import numpy as np
+import random
+import matplotlib.pyplot as plt
+import matplotlib.animation as animation
+
+# --- 1. Simulation Functions (MIC is required) ---
+
+def apply_pbc(positions, box_size):
+    """Applies periodic boundary conditions (PBC) in a box [0, L)."""
+    return np.remainder(positions, box_size)
+
+def initialize_positions(n_particles, box_size, dimensions=2):
+    """Creates a random initial configuration of N particles."""
+    return np.random.rand(n_particles, dimensions) * box_size
+
+def minimum_image_distance(p1, p2, box_size):
+    """
+    Calculates the distance between two points (p1, p2) applying
+    the minimum image convention (MIC) in a 2D box.
+    """
+    delta = p1 - p2
+    delta = delta - box_size * np.rint(delta / box_size)
+    return np.linalg.norm(delta)
+
+# --- 2. Simulation Parameters ---
+N_PARTICLES = 100        # Number of particles
+BOX_SIZE = 10.0          # Side length of the square box (L)
+DIMENSIONS = 2           # Dimensions (2D)
+MAX_DISPLACEMENT = 0.5   # Maximum displacement
+DENSITY = N_PARTICLES / (BOX_SIZE**DIMENSIONS)
+
+# --- 3. g(r) Parameters ---
+N_BINS = 100                             # Number of bins for the histogram
+R_MAX = BOX_SIZE / 2.0                   # Maximum distance (due to MIC)
+DR = R_MAX / N_BINS                      # Width of each bin
+BINS = np.linspace(0, R_MAX, N_BINS + 1) # Bin edges
+BIN_CENTERS = BINS[:-1] + DR / 2.0       # Bin centers
+
+# Sampling frequency for g(r) (Adjust if too slow!)
+# Updates the g(r) every N frames
+SAMPLE_FREQUENCY = 50 
+
+# --- 4. Global Variables for Statistics ---
+positions = initialize_positions(N_PARTICLES, BOX_SIZE, DIMENSIONS)
+total_histogram_counts = np.zeros(N_BINS)
+n_snapshots = 0
+
+# --- 5. Normalization Calculation (done only once) ---
+# V_shell = 2 * pi * r * dr
+V_shell = 2 * np.pi * BIN_CENTERS * DR
+pair_density = (N_PARTICLES * (N_PARTICLES - 1) / 2.0) / (BOX_SIZE**DIMENSIONS)
+ideal_counts_per_snapshot = pair_density * V_shell
+# Avoid division by zero
+ideal_counts_per_snapshot[0] = 1.0
+
+# --- 6. Visualization Setup (Subplots) ---
+# 1 row, 2 columns. figsize adjusts the total size.
+fig, ax = plt.subplots(1, 2, figsize=(12, 6))
+
+# --- Plot 1: Particles (ax[0]) ---
+ax[0].set_aspect('equal')
+ax[0].set_title("NVT Simulation (Live)")
+ax[0].set_xlabel(f"X Position ({BOX_SIZE}x{BOX_SIZE} Box)")
+ax[0].set_ylabel("Y Position")
+scat = ax[0].scatter(positions[:, 0], positions[:, 1], c='blue', s=20)
+ax[0].set_xlim(0, BOX_SIZE)
+ax[0].set_ylim(0, BOX_SIZE)
+# Text for the frame counter
+frame_text = ax[0].text(0.02, 1.01, '', transform=ax[0].transAxes)
+
+# --- Plot 2: g(r) (ax[1]) ---
+ax[1].set_title("g(r) (Cumulative Average)")
+ax[1].set_xlabel("Distance (r)")
+ax[1].set_ylabel("g(r)")
+ax[1].axhline(1.0, color='r', linestyle='--', label='g(r) = 1.0 (Theoretical)')
+# Initialize the g(r) line with empty data
+gr_line, = ax[1].plot(BIN_CENTERS, np.zeros(N_BINS), 'o-', markersize=3, label='g(r) (Simulated)')
+ax[1].set_xlim(0, R_MAX)
+ax[1].set_ylim(0, 2.0) # Initial Y-limit
+ax[1].legend()
+ax[1].grid(True, linestyle=':')
+
+plt.tight_layout() # Adjusts plots to prevent overlap
+
+# --- 7. Animation / Simulation Loop ---
+
+def update(frame):
+    """Function called by FuncAnimation every frame."""
+    global n_snapshots, total_histogram_counts, positions
+
+    # --- Task 1: Move particles (always executed) ---
+    for _ in range(N_PARTICLES): # One MC sweep
+        idx_particle = random.randint(0, N_PARTICLES - 1)
+        old_pos = positions[idx_particle]
+        displacement = (np.random.rand(DIMENSIONS) - 0.5) * 2 * MAX_DISPLACEMENT
+        new_pos = old_pos + displacement
+        new_pos_pbc = apply_pbc(new_pos, BOX_SIZE)
+        positions[idx_particle] = new_pos_pbc
+    
+    # Update the particle plot
+    scat.set_offsets(positions)
+    frame_text.set_text(f'Frame: {frame}')
+
+    # --- Task 2: Calculate g(r) (executed occasionally) ---
+    if frame % SAMPLE_FREQUENCY == 0 and frame > 0:
+        n_snapshots += 1
+        
+        # Calculate distances for this snapshot
+        snapshot_distances = []
+        for i in range(N_PARTICLES):
+            for j in range(i + 1, N_PARTICLES):
+                dist = minimum_image_distance(positions[i], positions[j], BOX_SIZE)
+                if dist <= R_MAX:
+                    snapshot_distances.append(dist)
+        
+        # Add to the CUMULATIVE histogram
+        hist, _ = np.histogram(snapshot_distances, bins=BINS)
+        total_histogram_counts[0] = 0 # Ignore the r=0 bin
+        total_histogram_counts += hist
+
+        # Calculate the average g(r) UP TO NOW
+        # total_ideal_counts = ideal_counts_per_snapshot * n_snapshots
+        g_r_cumulative = total_histogram_counts / (ideal_counts_per_snapshot * n_snapshots)
+        
+        # Update the g(r) plot
+        gr_line.set_ydata(g_r_cumulative)
+        
+        # (Optional) Readjust g(r) Y-axis to see convergence
+        if frame < 1000: # Only at the beginning
+             max_y = np.max(g_r_cumulative[1:]) * 1.2 # Ignore bin 0
+             ax[1].set_ylim(0, max(2.0, max_y))
+
+    # Return the artists that have been modified
+    return scat, gr_line, frame_text,
+
+# --- 8. Run the Animation ---
+ani = animation.FuncAnimation(fig, update, frames=None,
+                            interval=1, # Low interval for max speed
+                            blit=False, # blit=False is more robust
+                            cache_frame_data=False)
+
+plt.show()
+
+print("\nSimulation (dashboard) complete.")
