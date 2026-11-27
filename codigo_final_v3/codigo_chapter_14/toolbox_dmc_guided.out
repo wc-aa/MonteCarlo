@@ -1,0 +1,14 @@
+Guided DMC for the hydrogen atom (E_0 = -1/2 Ha), guide e^{-alpha r}
+Exact guide, alpha = 1 (dtau = 0.02, 2000 walkers, 4000 steps):
+  <E_L> = -0.500000 Ha; population variance 0.00; acceptance 0.9982
+  <r> = 1.5005 +/- 0.0035 (exact 1.5)
+Imperfect guide, alpha = 0.85 (E_VMC = -0.48875 Ha); 2000 walkers, tau = 80:
+  dtau = 0.040: E = -0.49971 +/- 0.00034 Ha
+  dtau = 0.020: E = -0.50016 +/- 0.00041 Ha
+  dtau = 0.010: E = -0.49997 +/- 0.00033 Ha
+  dtau = 0.005: E = -0.49969 +/- 0.00040 Ha
+  weighted linear fit: E(dtau -> 0) = -0.49994 +/- 0.00032 Ha
+Same guide without the Metropolis-Hastings filter (tau = 80):
+  dtau = 0.040: E = -0.49585 +/- 0.00045 Ha
+  dtau = 0.010: E = -0.49806 +/- 0.00027 Ha
+Figure saved: figures/fig_14_dmc_guided.png

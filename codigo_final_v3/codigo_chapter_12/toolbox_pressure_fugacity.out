@@ -1,0 +1,10 @@
+Ideal limit: phi(300 K, 10 Pa) = 0.99999979
+Largest residual of the cubic (12.26) over 80 pressures: 1.1e-15
+Saturation at 150 K: p_sat = 0.694007 MPa; Z_vapor = 0.8734, Z_liquid = 0.0207; |ln(f_v/f_l)| = 3.3e-16
+Activity at 300 K (nm^-3):   p (MPa)   phi      p/kT     phi p/kT
+                                0.1   0.9979    0.0241    0.0241
+                                1.0   0.9792    0.2414    0.2364
+                                5.0   0.9034    1.2072    1.0905
+                               10.0   0.8258    2.4143    1.9937
+                               20.0   0.7242    4.8286    3.4970
+Figure saved: figures/fig_12_pressure_fugacity.png

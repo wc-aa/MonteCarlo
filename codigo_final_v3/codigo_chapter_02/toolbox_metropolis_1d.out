@@ -1,0 +1,8 @@
+1D Metropolis sampling in a double well (T = 1.0):
+  <x>   sampled: -0.0003 (expected by symmetry: ~0.0)
+  <x^2> sampled: 0.8363
+  Acceptance rate: 53.4%
+1D Metropolis test completed successfully.
+  <x^2> sampled: 0.8363 +/- 0.0027 (50 blocks) | exact (quadrature): 0.8327
+  Sign changes of x along the chain: 22722 in 100000 steps
+Figure saved: figures/toolbox_metropolis_1d.png

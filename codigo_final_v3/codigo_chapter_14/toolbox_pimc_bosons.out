@@ -1,0 +1,7 @@
+Two noninteracting bosons in V(x) = x^2/2, beta = 8.0, P = 16; 20000 sweeps
+Fraction of sweeps in the exchange cycle: 0.5026 +/- 0.0146
+  exact for P = 16: 0.4998
+<x^2> per bead: 0.47145
+Total energy, virial identity: 0.9429 +/- 0.0277
+  exact for P = 16: 0.97050; continuum: 1.00034; ground state: 1
+Figure saved: figures/fig_14_pimc_bosons.png

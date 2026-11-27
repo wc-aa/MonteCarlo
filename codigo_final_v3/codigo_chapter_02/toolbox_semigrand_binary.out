@@ -1,0 +1,5 @@
+Ideal semi-grand canonical (Delta mu = 0.8, T = 1.0):
+  Mole fraction x_B, theory:  0.6900
+  Mole fraction x_B, sampled: 0.6912
+  Relative error:             0.18%
+Semi-grand canonical test passed.

@@ -1,0 +1,33 @@
+(0) Lattice (L = 8, 3000 events): largest difference local update - global rebuild 0.0e+00; N, O, H atom balances (0, 0, 0) (lattice), (0, 0, 0) (well mixed)
+    MF rate equations with k16 and k17 multiplied by s = 0.001 (relative change of the production rates):
+      T = 450 K: N2 0.1360 -> 0.1360 ( +0.0%), NO 0.0000 -> 0.0000   (NO < 1e-3)
+      T = 500 K: N2 0.7132 -> 0.7132 ( +0.0%), NO 0.0005 -> 0.0005   (NO < 1e-3)
+      T = 550 K: N2 1.1532 -> 1.1532 ( +0.0%), NO 0.0085 -> 0.0085  -0.0%
+      T = 600 K: N2 1.2353 -> 1.2354 ( +0.0%), NO 0.0549 -> 0.0549  -0.1%
+      T = 650 K: N2 1.0774 -> 1.0779 ( +0.0%), NO 0.1945 -> 0.1940  -0.3%
+      T = 700 K: N2 0.7690 -> 0.7709 ( +0.3%), NO 0.4619 -> 0.4595  -0.5%
+      T = 750 K: N2 0.4121 -> 0.4166 ( +1.1%), NO 0.7837 -> 0.7782  -0.7%
+      T = 800 K: N2 0.1467 -> 0.1523 ( +3.8%), NO 1.0040 -> 0.9972  -0.7%
+      T = 850 K: N2 0.0345 -> 0.0378 ( +9.5%), NO 1.0504 -> 1.0464  -0.4%
+(a) Well-mixed KMC, M = 10000 sites, start from the MF state, 0.5 s discarded, 2 s observed (4 blocks)
+      T (K)   N2 KMC            N2 MF    NO KMC            NO MF    N2O KMC
+       450   0.1336 +/- 0.0034  0.1360   0.0000 +/- 0.0000  0.0000   0.0000
+       500   0.7089 +/- 0.0030  0.7132   0.0006 +/- 0.0001  0.0005   0.0003
+       550   1.1460 +/- 0.0061  1.1532   0.0085 +/- 0.0001  0.0085   0.0011
+       600   1.2313 +/- 0.0039  1.2354   0.0554 +/- 0.0012  0.0549   0.0019
+       650   1.0784 +/- 0.0049  1.0779   0.2062 +/- 0.0048  0.1940   0.0026
+       700   0.7638 +/- 0.0027  0.7709   0.4542 +/- 0.0044  0.4595   0.0025
+       750   0.4122 +/- 0.0028  0.4166   0.7836 +/- 0.0071  0.7782   0.0016
+       800   0.1549 +/- 0.0028  0.1523   1.0013 +/- 0.0075  0.9972   0.0005
+       850   0.0416 +/- 0.0012  0.0378   1.0235 +/- 0.0142  1.0464   0.0002
+(b) Finite size at 650 K (MF: N2 1.0779, NO 0.1940, theta_O 0.0076, theta_NO 0.0030)
+      M =   500: N2 0.9941 +/- 0.0134, NO 0.2682 +/- 0.0139; mean numbers of O and NO on the surface 5.7, 2.1
+      M =  2000: N2 1.0653 +/- 0.0043, NO 0.2114 +/- 0.0020; mean numbers of O and NO on the surface 17.0, 6.7
+      M =  8000: N2 1.0789 +/- 0.0020, NO 0.1922 +/- 0.0029; mean numbers of O and NO on the surface 63.6, 25.6
+      M = 32000: N2 1.0838 +/- 0.0056, NO 0.1988 +/- 0.0041; mean numbers of O and NO on the surface 247.1, 99.1
+(c) Lattice L = 20 at 550 K, 800000 events per run (first half discarded), two runs per hop rate; MF: N2 1.1532, NO 0.0085
+      h =      0: N2 0.2868 +/- 0.0266, NO 0.0484 +/- 0.0063; simulated time 1.310 s per run; theta_N 0.082, theta_NH 0.053, theta_NO 0.301, theta_O 0.090; share of events: R5/R5- 0.82, R11/R11- 0.18, hops 0.00
+      h =    100: N2 0.2797 +/- 0.0101, NO 0.0831 +/- 0.0120; simulated time 1.426 s per run; theta_N 0.067, theta_NH 0.023, theta_NO 0.345, theta_O 0.096; share of events: R5/R5- 0.57, R11/R11- 0.28, hops 0.14
+      h =   1000: N2 0.3064 +/- 0.0175, NO 0.0950 +/- 0.0025; simulated time 0.697 s per run; theta_N 0.072, theta_NH 0.013, theta_NO 0.327, theta_O 0.086; share of events: R5/R5- 0.16, R11/R11- 0.13, hops 0.70
+Figure saved: figures/rl_10_6_nh3_oxidation.png
+Total running time: 468 s

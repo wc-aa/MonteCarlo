@@ -1,0 +1,19 @@
+Exact enumeration up to n = 12 steps: c_12 = 324932, <R^2>_12 = 34.1870
+
+  n  c_n exact     c_n Rosenbluth  <R2> exact    <R2> simple     <R2> Rosenbluth  success sim success exact
+  4        100        100 +- 0            7.040    7.049 +- 0.011     7.046 +- 0.009     0.9252        0.9259
+  6        780        779 +- 1           12.574   12.548 +- 0.022    12.569 +- 0.023     0.8017        0.8025
+  8       5916       5908 +- 7           19.013   19.054 +- 0.035    18.948 +- 0.031     0.6752        0.6763
+ 10      44100      44228 +- 69          26.243   26.287 +- 0.049    26.316 +- 0.054     0.5617        0.5601
+ 12     324932     323913 +- 629         34.187   34.272 +- 0.065    34.160 +- 0.091     0.4595        0.4586
+
+   n  <R^2> Rosenbluth  effective sample fraction
+  10             26.41                     0.8020
+  25            103.02                     0.3245
+  50            269.92                     0.0572
+ 100            643.59                     0.0057
+ 200           2212.23                     0.0007
+
+Weight degeneracy: <R^2> for n = 100 from four independent batches of 1000 walks
+     653.2 (eff. fraction 0.0069)     686.2 (eff. fraction 0.0129)    1228.9 (eff. fraction 0.0105)    1152.7 (eff. fraction 0.0017)
+Figure saved: figures/toolbox_rosenbluth_growth.png

@@ -1,0 +1,9 @@
+Double well V(x) = 0.25 (x^2 - 4)^2, k_BT = 1; 13 windows, K = 12.0,
+centers -2.4 ... 2.4,
+15 000 Metropolis steps per window; WHAM with 120 bins on [-3.5, 3.5]
+Complete set: RMSD(PMF - V) for |x| <= 2.6 = 0.0414
+   60 bins: RMSD = 0.0356
+  240 bins: RMSD = 0.0501
+Gap: windows with |x0| < 1.3 removed, 6 left; empty bins in |x| <= 2.6: 22
+  offset right - left basin: +0.0258 (guess 0), +2.0258 (guess +2); exact 0
+Figure saved: figures/fig_13_umbrella_wham.png

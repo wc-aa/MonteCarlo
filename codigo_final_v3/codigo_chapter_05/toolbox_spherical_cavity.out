@@ -1,0 +1,4 @@
+Valid configuration (hard wall):    E = -0.0011
+Violating configuration (hard wall): E = inf
+Penalized configuration (soft wall): E = 0.9993
+OK: the hard wall rejects (E = inf) and the soft wall penalizes (finite E).

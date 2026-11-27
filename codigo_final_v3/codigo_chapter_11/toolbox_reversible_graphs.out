@@ -1,0 +1,4 @@
+N = 6, maximum valence 2, z = 1.7: 1858 valid graphs out of 32768 edge subsets
+mean number of bonds: exact 4.4726; toggle 4.4770; pairs with M_f/M_b' 4.4725; pairs without the ratio 4.6106
+largest |dP| (bonds / largest cluster): toggle 0.0016 / 0.0046; pairs 0.0005 / 0.0024; without the ratio 0.2627 / 0.1176
+Figure saved: figures/fig_11_reversible_graphs.png

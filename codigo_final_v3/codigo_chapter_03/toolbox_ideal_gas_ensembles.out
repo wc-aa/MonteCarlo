@@ -1,0 +1,7 @@
+Ideal gas NPT (N=100, P=2.0, T=1.0):
+  <V> theory = 50.50 | sampled = 50.46 | error = 0.09%
+  sigma_V^2/<V>^2 = 0.0096 | 1/(N+1) = 0.0099
+Ideal gas muVT (z=2.5, V=20.0):
+  <N> theory = 50.00 | sampled = 50.14 | Fano (sigma_N^2/<N>) = 0.96
+Ideal gas in NPT and muVT validated.
+Figure saved: figures/toolbox_ideal_gas_ensembles.png

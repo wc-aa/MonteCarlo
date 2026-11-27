@@ -1,0 +1,10 @@
+N = 50 oscillators, 20000 samples at beta_0 = 1.0; <U> = 75.12 (exact 75.00)
+ beta    exact <U>   reweighted <U>   rel. error   N_eff
+ 0.50      150.00          110.37      -26.4 %        5.8
+ 0.70      107.14          101.58       -5.2 %       45.5
+ 0.90       83.33           83.30       -0.0 %     8292.4
+ 1.10       68.18           68.34       +0.2 %    10825.8
+ 1.30       57.69           58.38       +1.2 %      540.9
+ 1.60       46.88           50.52       +7.8 %       20.5
+ 2.00       37.50           47.80      +27.5 %        6.1
+Figure saved: figures/toolbox_reweighting_overlap.png

@@ -1,0 +1,5 @@
+N = 150, h = 0.0, 3000 + 15000 sweeps, 60 temperatures, seed = 2026
+T = 1.000: E/N = -0.7606 (exact -0.7616); Cv/N = 0.4444 (exact 0.4200)
+max Cv sim = 0.4470 at T = 0.800; exact max on grid = 0.4381
+max |E_sim - E_exact| = 0.0024
+elapsed 282 s

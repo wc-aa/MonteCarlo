@@ -1,0 +1,10 @@
+Coupled-decoupled CBMC of the flexible trimer (beta = 1)
+  coupled-decoupled: <u_ext> = -0.9412 +/- 0.0035 (exact -0.9369)
+    KL(phi) = 0.0008, acceptance = 0.579
+  naive (u_ext ignored): <u_ext> = -0.5836 +/- 0.0039, KL(phi) = 0.1429
+Cost model (illustrative constants):
+  speedup(N = 80, k = 2, no Ewald) = 0.11x
+  speedup(N = 8000, k = 16, N_k = 2000) = 21.5x
+  crossover N* without Ewald: 732 molecules for k = 2 trials, 92 for k = 16
+  with N_k = 2000 Ewald vectors the GPU wins at any N: speedup(N = 1) = 2.30x
+Figure saved: figures/fig_15_coupled_decoupled_cbmc.png

@@ -1,0 +1,9 @@
+pH = pKa = 5, k = 5, a = 1.5; 40000 attempts per protocol after 3000 discarded
+stages  fraction_A-  acceptance
+     1      0.5030      0.0935
+     2      0.4986      0.1258
+     4      0.5068      0.1708
+     8      0.5016      0.2430
+    16      0.5031      0.3511
+    32      0.4995      0.4728
+Figure saved: figures/fig_9_ncmc_stages.png

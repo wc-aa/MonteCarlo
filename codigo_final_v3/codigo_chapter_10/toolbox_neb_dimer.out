@@ -1,0 +1,17 @@
+Minima (Newton-polished):
+  A: (-0.5582,  1.4417)  E =  -146.700
+  B: ( 0.6235,  0.0280)  E =  -108.167
+  C: (-0.0500,  0.4667)  E =   -80.768
+CI-NEB A -> C, 15 images: climbing image at (-0.8220, 0.6243), E = -40.665; Newton-polished saddle (-0.8220, 0.6243), E = -40.665; Hessian eigenvalues [-750.9  490.2]
+Dimer searches from C (start = C + random displacement of 0.05, random initial orientation):
+  run 1: saddle (-0.8220,  0.6243), E =  -40.665, eigenvalues [-750.9  490.2], 174 steps
+  run 2: saddle (-0.8220,  0.6243), E =  -40.665, eigenvalues [-750.9  490.2], 202 steps
+  run 3: NOT CONVERGED, last point ( 0.0822,  0.4185), E =  -78.314, eigenvalues [150.4 999.8], 20000 steps
+  run 4: saddle (-0.8220,  0.6243), E =  -40.665, eigenvalues [-750.9  490.2], 196 steps
+  run 5: saddle ( 0.2125,  0.2930), E =  -72.249, eigenvalues [-735.2  510.9], 102 steps
+  run 6: saddle (-0.8220,  0.6243), E =  -40.665, eigenvalues [-750.9  490.2], 186 steps
+Harmonic TST rates out of C at kT = 10 (Mueller-Brown units, unit mass):
+  C -> A via the saddle found by NEB: dE =  40.10, prefactor 4.110, k = 7.4509e-02
+  C -> B via the second saddle: dE =   8.52, prefactor 4.026, k = 1.7176e+00
+  branching ratio into B: 0.9584
+Figure saved: figures/fig_10_neb_dimer.png

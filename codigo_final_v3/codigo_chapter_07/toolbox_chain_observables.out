@@ -1,0 +1,8 @@
+FJC, N = 200 monomers, 10000 chains (S(q) from 1500)
+<R^2>  = 198.12 +- 1.60   exact (N-1)b^2 = 199
+<Rg^2> = 33.463 +- 0.171   exact (N^2-1)b^2/6N = 33.333
+<Rg^2>/<R^2> = 0.1689   exact (N+1)/(6N) = 0.1675
+<l1> : <l2> : <l3> = 1 : 2.72 : 11.99
+<b_asp>/<Rg^2> = 0.645
+max |S_sim/S_exact - 1| over 50 q values = 0.009
+Figure saved: figures/toolbox_chain_observables.png

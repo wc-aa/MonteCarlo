@@ -1,0 +1,7 @@
+GCMC ideal gas (activity z = 3.0, volume V = 15.0):
+  <N> analytical: 45.00
+  <N> sampled:    44.59
+  Relative error: 0.91%
+GCMC moves validated.
+  after 2000 steps: <N> = 44.65, var(N) = 48.88, var/<N> = 1.095 (Poisson: 1)
+Figure saved: figures/toolbox_gcmc_ideal_gas.png

@@ -1,0 +1,9 @@
+Lennard-Jones energy with cutoff and tail correction:
+  Truncated energy (r < r_c = 2.50 sigma) : -646.5309 epsilon
+  Analytical tail correction U_tail         : -50.2849 epsilon
+  Truncated + tail (full-potential estimate): -696.8157 epsilon
+  Truncated and shifted model (no tail)     : -589.4217 epsilon
+  Per particle, r_c = 2.5 / 5.0: truncated -5.1722 / -5.4819, truncated + tail -5.5745 / -5.5323
+LJ energy check completed.
+  Lattice of 1000 particles, r_c = 1.5-5.0: truncated -2.950 to -5.482, truncated + tail -4.760 to -5.532, shifted -1.989 to -5.432 (per particle)
+Figure saved: figures/toolbox_lennard_jones_cutoff.png

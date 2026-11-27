@@ -1,0 +1,5 @@
+N = 108 hard spheres, 2000 production sweeps, 2000 ghosts per sweep
+ eta    rho*   P_insert     beta*mu_ex (Widom)   Carnahan-Starling
+ 0.05  0.095  6.430e-01     0.442 +/- 0.0005        0.441
+ 0.35  0.668  1.467e-03     6.525 +/- 0.1029        6.650
+Figure saved: figures/toolbox_widom_hard_spheres.png

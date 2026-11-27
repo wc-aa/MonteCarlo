@@ -1,0 +1,15 @@
+Trial function exp(-alpha x^2) for H = -(1/2) d2/dx2 + x^2/2 (E_0 = 1/2)
+Scan of alpha, 40 000 Metropolis steps per value:
+  alpha    <E_L>     exact     Var(E_L)    exact
+  0.10   1.38253   1.30000    3.24723    2.88000
+  0.25   0.63972   0.62500    0.29543    0.28125
+  0.40   0.51729   0.51250    0.02732    0.02531
+  0.50   0.50000   0.50000    0.00000    0.00000
+  0.70   0.53028   0.52857    0.05768    0.05878
+  1.00   0.63050   0.62500    0.27535    0.28125
+Lowest energy of the scan at alpha = 0.500: 0.500000
+alpha = 0.5, 50 000 steps: <E_L> = 0.500000, Var(E_L) = 0.000e+00
+Gradient descent with (14.15) from alpha = 0.15 (60 iterations, 4000 steps):
+  final alpha 0.4994; mean of the last 10: 0.4992
+  mean |gradient| of the last 10: 0.0018; final energy 0.5000
+Figure saved: figures/fig_14_vmc_harmonic.png

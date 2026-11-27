@@ -1,0 +1,6 @@
+M =   8: exact 0.47082 | E_th = 0.4703 +/- 0.0007 (-0.7 s.e.), sd per config 0.214 | E_cv = 0.4720 +/- 0.0015 (+0.8 s.e.), sd per config 0.222 | <x^2> bead 0.4727 +/- 0.0019 | <x_c^2> 0.1681 +/- 0.0010 (1/beta = 0.1667)
+M =  16: exact 0.49396 | E_th = 0.4946 +/- 0.0017 (+0.4 s.e.), sd per config 0.380 | E_cv = 0.4972 +/- 0.0017 (+1.9 s.e.), sd per config 0.217 | <x^2> bead 0.4982 +/- 0.0019 | <x_c^2> 0.1686 +/- 0.0009 (1/beta = 0.1667)
+M =  32: exact 0.50031 | E_th = 0.5023 +/- 0.0048 (+0.4 s.e.), sd per config 0.607 | E_cv = 0.4993 +/- 0.0020 (-0.5 s.e.), sd per config 0.211 | <x^2> bead 0.5009 +/- 0.0025 | <x_c^2> 0.1698 +/- 0.0014 (1/beta = 0.1667)
+M =  64: exact 0.50194 | E_th = 0.5082 +/- 0.0059 (+1.1 s.e.), sd per config 0.894 | E_cv = 0.5032 +/- 0.0020 (+0.6 s.e.), sd per config 0.210 | <x^2> bead 0.5034 +/- 0.0024 | <x_c^2> 0.1671 +/- 0.0013 (1/beta = 0.1667)
+M = 128: exact 0.50235 | E_th = 0.5031 +/- 0.0069 (+0.1 s.e.), sd per config 1.299 | E_cv = 0.5054 +/- 0.0050 (+0.6 s.e.), sd per config 0.213 | <x^2> bead 0.5072 +/- 0.0054 | <x_c^2> 0.1703 +/- 0.0017 (1/beta = 0.1667)
+Figure saved: figures/fig_14_rl_pimc_estimators.png

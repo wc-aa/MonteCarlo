@@ -1,0 +1,4 @@
+chain                 acceptance   mode crossings   tau_int(mode)   ESS(mode)   <mode>
+local proposals           0.8587               23         27187.0        11.0   +0.423
+local + global jumps      0.8547            14221            21.0     14292.8   -0.021
+Figure saved: figures/fig_11_acceptance_ess.png

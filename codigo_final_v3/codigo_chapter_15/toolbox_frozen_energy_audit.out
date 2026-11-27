@@ -1,0 +1,25 @@
+Rung 1 - terms of Equation (15.37), K:
+  U_LJ_SR                 6426.8259
+  U_LJ_tail                 -4.6506
+  U_Coul_real            -1157.2047
+  U_Coul_recip             866.3744
+  U_Coul_self           -19402.1274
+  U_Coul_intra_excl      18381.1786
+  U_bonded                   1.3335
+  U_total                 5111.7294
+  Ewald: U_Coul = -1311.7793 K (alpha = 0.28), -1311.7793 K (alpha = 0.34)
+  with k_max = 4: U_Coul = -1362.3446 K (error -50.5653 K)
+  engine B: no tail correction: U = 5116.3801 K
+    diagnosis: tail correction omitted
+  engine C: shifted LJ, no tail: U = 5119.7858 K
+    diagnosis: shifted LJ potential at r_c
+  engine D: exclusion not subtracted: U = -13269.4491 K
+    diagnosis: intramolecular Ewald exclusion not subtracted
+Rung 3 - burn-in detected at 100 and 50 steps
+  tau_int = 4.90 and 4.81 (exact 5.06); N_eff = 805, 826
+  blocking curve (block length: standard error):
+  1: 0.0200, 2: 0.0270, 4: 0.0358, 8: 0.0452, 16: 0.0539
+  32: 0.0583, 64: 0.0561, 128: 0.0557
+  means 14.986 +/- 0.061 and 14.953 +/- 0.064: Z_cross = 0.37
+  same pair, code 2 shifted by 0.6 (another Hamiltonian): Z_cross = 6.44
+Figure saved: figures/fig_15_frozen_energy_audit.png

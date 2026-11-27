@@ -1,0 +1,9 @@
+Trap center moved 0 -> 4 (k = 1, k_BT = 1): Delta F = 0; 3000 attempts
+Control: one step without propagation = instantaneous energy change
+protocol          acceptance  <W>, <dE>  <exp(-W)>  evaluations  accepted/1000
+instantaneous         0.0527      7.834      0.784            1           52.7
+NCMC,  5 x 4          0.1280      5.277      0.838           50            2.6
+NCMC, 10 x 4          0.2117      3.653      1.361          100            2.1
+NCMC, 25 x 4          0.3640      1.737      0.936          250            1.5
+NCMC, 50 x 4          0.5017      0.903      0.992          500            1.0
+Figure saved: figures/fig_13_ncmc_trap.png

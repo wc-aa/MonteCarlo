@@ -1,0 +1,6 @@
+Check of the Maxwell relation (dS/dV)_T = (dP/dT)_V:
+  (dS/dV)_T from A(T,V):  8685.057037 J K^-1 m^-3
+  (dP/dT)_V from P(T,V):  8685.053866 Pa/K
+  Analytical nR/(V - nb): 8685.053866
+  Relative difference:    3.65e-07
+Maxwell relation validated.

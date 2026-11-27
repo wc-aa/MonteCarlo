@@ -1,0 +1,17 @@
+   N  accept            <R^2>          <Rg^2>     <Rg^2>/<R^2>
+  25   0.680     64.65 +- 0.41     9.874 +- 0.043    0.1527 +- 0.0012
+  50   0.645    156.61 +- 1.19    23.983 +- 0.138    0.1531 +- 0.0015
+ 100   0.611    375.46 +- 3.16    58.039 +- 0.393    0.1546 +- 0.0017
+ 200   0.581    860.24 +- 7.49   133.379 +- 0.973    0.1550 +- 0.0018
+ 400   0.555   2023.13 +- 18.87  318.324 +- 2.546    0.1573 +- 0.0019
+
+local exponents nu(N) from <R^2>: 0.620 0.622 0.594 0.615
+pure power law, N = 100-400:  nu from <R^2> = 0.604,  nu from <Rg^2> = 0.610
+with correction to scaling (Delta = 0.56), N = 50-400:  nu from <R^2> = 0.595 +- 0.015
+with correction to scaling (Delta = 0.56), N = 50-400:  nu from <Rg^2> = 0.603 +- 0.013
+reference: nu = 0.5877 +- 0.0006 (three-dimensional SAWs)
+<Rg^2>/<R^2> at N = 400: 0.1573 +- 0.0019   (universal 0.1599; ideal chain 1/6 = 0.1667)
+S(q), N = 400: intermediate slope = -1.639   (-1/nu = -1.702; Gaussian -2)
+C(s), s = 1..5: 0.328 0.199 0.138 0.104 0.085
+Figure saved: figures/rl_real_chain_good_solvent.png
+elapsed 514 s

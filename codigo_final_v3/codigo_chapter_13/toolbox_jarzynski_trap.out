@@ -1,0 +1,13 @@
+Trap k = 1.5 dragged by d = 3 at constant speed; Delta F = 0 exactly
+   tau |      <W> |  std(W) |  -ln<exp(-W)> | block error
+   1.0 |   4.2329 |  2.9705 |        0.2558 | 0.2149
+   5.0 |   1.5483 |  1.7626 |        0.0868 | 0.0860
+  15.0 |   0.6043 |  1.0729 |        0.0630 | 0.0334
+Estimator from small samples at tau = 1 (subsets of the 1500 works):
+    N     mean of Delta F_J   std across subsets   subsets
+    5     +2.0268            1.8477           300
+   10     +1.4552            1.5171           150
+   30     +0.8268            1.0272           50
+  100     +0.5308            0.7394           15
+  300     +0.4018            0.5824           5
+Figure saved: figures/fig_13_jarzynski_trap.png

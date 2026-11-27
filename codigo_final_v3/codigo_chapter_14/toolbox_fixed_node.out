@@ -1,0 +1,13 @@
+Two spinless fermions in V = (x1^2 + x2^2)/2; exact E_0 = 2, node x1 = x2
+Guided, exact guide (alpha = 1): <E_L> = 2.000000
+  node violations 0, acceptance 0.9954
+Guided, alpha = 0.85, 2000 walkers, tau = 40:
+  dtau = 0.040: E = 2.00075 +/- 0.00057, violations 0
+  dtau = 0.020: E = 2.00039 +/- 0.00063, violations 0
+  dtau = 0.010: E = 2.00019 +/- 0.00066, violations 0
+  dtau = 0.005: E = 1.99918 +/- 0.00064, violations 0
+Bare diffusion with an absorbing node, no guide (1500 walkers, tau = 25):
+  dtau = 0.0100: E_T = 1.9422 +/- 0.0113; walkers removed per step 7.27
+  dtau = 0.0400: E_T = 1.8994 +/- 0.0157; walkers removed per step 25.44
+  dtau = 0.0025: E_T = 1.9514 +/- 0.0120; walkers removed per step 1.86
+Figure saved: figures/fig_14_fixed_node.png

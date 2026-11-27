@@ -1,0 +1,13 @@
+    model   N  sweeps  accept  max|b-1|   <Rg^2>  tau_int (sweeps)
+    ideal   8   20000   1.000   5.9e-13    1.289               4.0
+    ideal  16   40000   1.000   5.8e-13    2.643              25.3
+    ideal  32   80000   1.000   1.0e-12    5.326             101.2
+      WCA   8   20000   0.780   8.9e-14    2.120               5.6
+      WCA  16   40000   0.780   2.9e-13    5.585              44.8
+      WCA  32   80000   0.784   9.5e-13   14.140             329.5
+
+Ideal chain, N = 16: <R^2>/(N-1)b^2 = 1.022 +- 0.023 (exact 1), error with tau_int(R^2) = 15.6 sweeps
+Ideal chain, N = 16: <Rg^2> = 2.643, exact (N^2-1)b^2/6N = 2.656
+tau_int(Rg^2) ~ N^z:  z = 2.32 (ideal), 2.94 (WCA)
+Figure saved: figures/toolbox_local_moves.png
+elapsed 234 s

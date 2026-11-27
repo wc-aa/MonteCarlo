@@ -1,0 +1,23 @@
+Overdamped particle in V0[cos(2 pi x) + cos(2 pi y)], V0 = k_BT = gamma = 1
+dt = 0.005; 400 walkers, 2000 steps discarded, 20 000 measured per force
+  F_drv    <v_x> +/- error       Fokker-Planck    free drift F/gamma
+    0.0    +0.0018 +/- 0.0057        0.0000          0.00
+    1.0    +0.6336 +/- 0.0056        0.6300          1.00
+    2.0    +1.3085 +/- 0.0058        1.2945          2.00
+    3.0    +2.0338 +/- 0.0062        2.0184          3.00
+    4.0    +2.8248 +/- 0.0066        2.8129          4.00
+    6.0    +4.5998 +/- 0.0075        4.5977          6.00
+    8.0    +6.5810 +/- 0.0085        6.5665          8.00
+   12.0   +10.7424 +/- 0.0081       10.7252         12.00
+Start at x = 0.5 instead of 0, F_drv = 3: <v_x> = 2.0427 +/- 0.0091
+Time-step bias at F_drv = 3 (1000 walkers, total time 100, transient 10):
+  dt = 0.02    <v_x> = 2.1310 +/- 0.0043; minus Fokker-Planck +0.1126
+  dt = 0.01    <v_x> = 2.0431 +/- 0.0041; minus Fokker-Planck +0.0246
+  dt = 0.005   <v_x> = 2.0170 +/- 0.0041; minus Fokker-Planck -0.0015
+  dt = 0.0025  <v_x> = 2.0213 +/- 0.0039; minus Fokker-Planck +0.0028
+Largest deviation of the histogram of x mod 1 (40 bins) from Fokker-Planck
+(400 walkers, time 100):
+  F_drv =   0:  dt = 0.005   0.168  dt = 0.00125 0.035
+  F_drv =   3:  dt = 0.005   0.156  dt = 0.00125 0.039
+  F_drv =   8:  dt = 0.005   0.140  dt = 0.00125 0.041
+Figure saved: figures/fig_13_ness_particle.png

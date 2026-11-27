@@ -1,0 +1,23 @@
+(a) Dilute limit, k = 0.8 per direction (lattice units), 4000 trajectories per time
+    t =   1.0: <r^2> =   3.268 +/- 0.060   (exact 4kt =   3.200)
+    t =   2.0: <r^2> =   6.303 +/- 0.108   (exact 4kt =   6.400)
+    t =   4.0: <r^2> =  12.573 +/- 0.212   (exact 4kt =  12.800)
+    t =   8.0: <r^2> =  26.688 +/- 0.424   (exact 4kt =  25.600)
+    t =  16.0: <r^2> =  51.637 +/- 0.805   (exact 4kt =  51.200)
+    D from the weighted slope: 0.8060 +/- 0.0060 (exact 0.8000)
+(b) Arrhenius: nu = 25 (lattice units), E_d = 0.12 eV, 3000 trajectories of duration 25 per temperature
+    T =   350 K: D = 0.4565 +/- 0.0086   (exact 0.4678)
+    T =   400 K: D = 0.7721 +/- 0.0136   (exact 0.7691)
+    T =   450 K: D = 1.1156 +/- 0.0208   (exact 1.1324)
+    T =   500 K: D = 1.5899 +/- 0.0287   (exact 1.5431)
+    T =   600 K: D = 2.5220 +/- 0.0456   (exact 2.4546)
+    chi^2 of the five estimates against the imposed law: 7.3 for 5 degrees of freedom
+    weighted fit: barrier 0.1238 +/- 0.0017 eV (imposed 0.12); prefactor 27.7 +/- 1.3 (imposed 25.0)
+(c) Tracer diffusion with exclusion: L = 80, k = 1, t = 100, null events
+    theta = 0.05: D_t/D = 0.9043 +/- 0.0447; mean field 1 - theta = 0.95; ratio 0.952; acceptance of attempts 0.949
+    theta = 0.20: D_t/D = 0.7192 +/- 0.0202; mean field 1 - theta = 0.80; ratio 0.899; acceptance of attempts 0.799
+    theta = 0.40: D_t/D = 0.4811 +/- 0.0095; mean field 1 - theta = 0.60; ratio 0.802; acceptance of attempts 0.599
+    theta = 0.60: D_t/D = 0.2665 +/- 0.0044; mean field 1 - theta = 0.40; ratio 0.666; acceptance of attempts 0.401
+    theta = 0.80: D_t/D = 0.1113 +/- 0.0016; mean field 1 - theta = 0.20; ratio 0.556; acceptance of attempts 0.200
+Figure saved: figures/rl_10_5_diffusion.png
+Total running time: 14 s

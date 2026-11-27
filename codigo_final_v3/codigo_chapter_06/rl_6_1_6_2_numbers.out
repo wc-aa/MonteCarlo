@@ -1,0 +1,57 @@
+Soft-RPM Ewald MC | N=216 | K-vecs=2108 | T*=5.0 | 100000 steps
+Equilibration: 50000 | Production: 50000
+Initial E: -56.673
+  Step   10000 | Acc: 57.9% | E:    457.832 | 3235 steps/s
+  Step   20000 | Acc: 54.1% | E:    447.456 | 3251 steps/s
+  Step   30000 | Acc: 52.6% | E:    506.318 | 3377 steps/s
+  Step   40000 | Acc: 52.2% | E:    441.964 | 3233 steps/s
+  Step   50000 | Acc: 51.8% | E:    388.261 | 3013 steps/s
+  → Equilibration done. E=388.261. Production starts.
+  Step   60000 | Acc: 51.4% | E:    382.717 | 3330 steps/s
+  Step   70000 | Acc: 51.0% | E:    425.664 | 3515 steps/s
+  Step   80000 | Acc: 50.9% | E:    444.557 | 3067 steps/s
+  Step   90000 | Acc: 50.8% | E:    486.975 | 3269 steps/s
+  Step  100000 | Acc: 50.5% | E:    488.356 | 3370 steps/s
+Computing thermodynamics and g(r)...
+<U>/N = 2.0403 +- 0.0282 | Cv/N = 0.2538 +- 0.0134 | acceptance 50.5% | g(r) samples 50
+Computing g(r)...
+Dashboard saved → softrpm_dashboard.png
+Slab Ewald MC | N=216 | K-vecs=1418 | αRc=3.0 | 120000 steps
+  Step   10000 | Acc: 67.8% | Mz:  -9.043 | E:      51.28 | 3728 steps/s
+  Step   20000 | Acc: 59.0% | Mz:  -4.015 | E:      61.25 | 3829 steps/s
+  Step   30000 | Acc: 55.9% | Mz: -25.719 | E:     100.59 | 3691 steps/s
+  Step   40000 | Acc: 54.7% | Mz:  14.858 | E:      66.13 | 3939 steps/s
+  Step   50000 | Acc: 53.7% | Mz:  -7.818 | E:      41.43 | 3639 steps/s
+  Step   60000 | Acc: 53.2% | Mz: -24.562 | E:      79.02 | 3722 steps/s
+  Step   70000 | Acc: 52.8% | Mz:   9.406 | E:      52.08 | 3832 steps/s
+  Step   80000 | Acc: 52.5% | Mz:  13.281 | E:      85.42 | 3874 steps/s
+  Step   90000 | Acc: 52.3% | Mz:  10.370 | E:      90.17 | 3753 steps/s
+  Step  100000 | Acc: 52.2% | Mz:  -5.080 | E:      70.80 | 3962 steps/s
+  Step  110000 | Acc: 52.2% | Mz:   9.345 | E:      64.46 | 3965 steps/s
+  Step  120000 | Acc: 52.2% | Mz:   7.644 | E:      62.57 | 3603 steps/s
+{
+ "s2": {
+  "U_mean": 75.35464009039721,
+  "U_sem": 1.84168356900797,
+  "U_var": 356.87527720872447,
+  "Cv_per_N": 0.18357781749419982,
+  "cv_sem": 0.022310403368219305,
+  "n_blocks": 10.0,
+  "n_prod": 60001.0,
+  "Mz_mean": 1.9435895709347184,
+  "Mz_std": 15.567825307188624
+ },
+ "s1_E0_ewald_kmax5": -56.84044532215665,
+ "s1_E0_ewald_kmax8": -56.6727087273173,
+ "s1_E0_repulsion": 84.8699854433307,
+ "s1_E0_madelung": -141.55276500000002,
+ "s1": {
+  "U_mean": 440.71526416216255,
+  "U_sem": 6.090591030059879,
+  "U_var": 1370.4030267020773,
+  "Cv_per_N": 0.2537783382781625,
+  "cv_sem": 0.013423591038691375,
+  "n_blocks": 10.0,
+  "n_prod": 50001.0
+ }
+}

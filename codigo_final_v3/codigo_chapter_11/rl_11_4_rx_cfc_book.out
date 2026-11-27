@@ -1,0 +1,15 @@
+(a) Ideal mixture: exact <N_C> = 23.512
+    direct: <N_C> = 23.505 +/- 0.015; largest |P - P_exact| = 0.0014; composition changes 360707
+    cfc   : <N_C> = 23.497 +/- 0.019; largest |P - P_exact| = 0.0058; composition changes 5081
+(b) Lennard-Jones liquid, T = 1.5, ln K = 2; 3 independent runs per point (mean and standard error over the runs)
+    density  method  <N_C>            reactive acceptance   changes   changes per 1e4 energy evaluations
+       0.50  direct   18.04 +/- 0.13                0.0149     20569        20.29
+       0.50  cfc      17.87 +/- 0.13                0.5419      1161         2.16
+       0.65  direct   10.21 +/- 0.12                0.0030      4215         4.16
+       0.65  cfc      10.56 +/- 0.21                0.4925       447         0.81
+       0.80  direct    3.95 +/- 0.19                0.0005       750         0.74
+       0.80  cfc       3.56 +/- 0.09                0.4312       218         0.38
+       0.85  direct    1.99 +/- 0.20                0.0004       502         0.50
+       0.85  cfc       1.96 +/- 0.23                0.3371       113         0.22
+Figure saved: figures/rl_11_4_rx_cfc.png
+Total running time: 971 s

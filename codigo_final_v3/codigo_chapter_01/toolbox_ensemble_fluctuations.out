@@ -1,0 +1,18 @@
+N particles     | <E> (J)         | sigma_E (J)     | sigma_E / <E>  
+-----------------------------------------------------------------
+1.00e+01        | 6.2129e-20      | 1.6042e-20      | 2.5820e-01     
+1.00e+02        | 6.2129e-19      | 5.0728e-20      | 8.1650e-02     
+1.00e+04        | 6.2129e-17      | 5.0728e-19      | 8.1650e-03     
+1.00e+06        | 6.2129e-15      | 5.0728e-18      | 8.1650e-04     
+1.00e+12        | 6.2129e-09      | 5.0728e-15      | 8.1650e-07     
+6.02e+23        | 3.7414e+03      | 3.9366e-09      | 1.0522e-12     
+
+Suppression of thermodynamic fluctuations in the limit N -> infinity shown.
+  sampled canonical energies, N =    10: sigma_E/<E> = 2.5683e-01 (exact 2.5820e-01)
+  sampled canonical energies, N =    30: sigma_E/<E> = 1.4868e-01 (exact 1.4907e-01)
+  sampled canonical energies, N =   100: sigma_E/<E> = 8.1681e-02 (exact 8.1650e-02)
+  sampled canonical energies, N =   300: sigma_E/<E> = 4.7193e-02 (exact 4.7140e-02)
+  sampled canonical energies, N =  1000: sigma_E/<E> = 2.5837e-02 (exact 2.5820e-02)
+  sampled canonical energies, N =  3000: sigma_E/<E> = 1.4938e-02 (exact 1.4907e-02)
+  sampled canonical energies, N = 10000: sigma_E/<E> = 8.1797e-03 (exact 8.1650e-03)
+Figure saved: figures/toolbox_ensemble_fluctuations.png

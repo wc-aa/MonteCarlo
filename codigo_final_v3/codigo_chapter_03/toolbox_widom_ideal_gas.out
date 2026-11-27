@@ -1,0 +1,8 @@
+Widom insertion method (ideal gas):
+  <exp(-beta Delta U_test)> = 1.000000
+  mu_excess                 = -0.000000 k_B T (theory = 0.0)
+  mu_ideal                  = -0.693147 k_B T
+  mu_total                  = -0.693147 k_B T
+Widom insertion in hard spheres (eta = 0.1340, 80000 insertions):
+  P_cav = 0.2474 | beta mu_ex = 1.3967 +/- 0.0164 | Carnahan-Starling: 1.4135
+Widom insertion validated.

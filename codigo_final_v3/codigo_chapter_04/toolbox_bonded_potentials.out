@@ -1,0 +1,11 @@
+Class I bonded potentials:
+  Harmonic bond at equilibrium (r = 1.53 A): 0.0000 kcal/mol
+  Harmonic bond stretched (r = 2.20 A):      134.67 kcal/mol (parabolic divergence)
+  Morse bond stretched (r = 2.20 A):         41.72 kcal/mol (asymptote D_e = 85)
+  C-C-C angle bent to 115 deg:               0.4607 kcal/mol
+Periodic Fourier torsion (alkanes):
+  trans  (phi = 180 deg): 0.000 kcal/mol (global minimum)
+  gauche (phi = 60 deg):  0.825 kcal/mol (local minimum)
+  cis    (phi = 0 deg):   4.400 kcal/mol (barrier maximum)
+Bonded potentials checked.
+Figure saved: figures/toolbox_bonded_potentials.png

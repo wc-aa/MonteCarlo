@@ -1,0 +1,14 @@
+Dividing surface moved from -2 to 2: Gamma_1 from +1.516 to -1.284, Gamma_2 from +0.571 to -0.669
+Relative excess Gamma_2^(1) = -0.10065, standard deviation over z0 = 4.3e-17
+Equation (12.62): d<N>/dmu = 4.17625487; beta Var(N) = 4.17625487
+Equation (12.63): q_st = k_B T - Cov(U,N)/Var(N) = 2.9000000000; k_B T + eps_s = 2.9000000000
+Equation (12.65) against a numerical derivative of <U> at fixed mu:
+    T      dU/dT (numerical)   Eq. (12.65)    Var(U - mu N)/(k_B T^2)
+    0.40      18.898845           18.898845      12.599230
+    1.00       6.160599            6.160599       4.107066
+    1.60       2.643792            2.643792       1.762528
+    2.20       1.439490            1.439490       0.959660
+    2.80       0.899877            0.899877       0.599918
+Largest |numerical - Eq. (12.65)| over 27 temperatures: 3.3e-07
+Figure saved: figures/fig_12_excess.png
+Figure saved: figures/fig_12_fluctuation_checks.png

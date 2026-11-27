@@ -1,0 +1,7 @@
+Hard spheres in NVT:
+  Reduced density rho* = 0.2560 | packing fraction eta = 0.1340
+  MC acceptance rate   = 84.31%
+  g(sigma+) = 1.3473 | Z measured = 1.7224 +/- 0.0395 | Z (Carnahan-Starling) = 1.7703
+Hard spheres in NPT (P* = 1.0): <eta> = 0.2079 +/- 0.0027 | Carnahan-Starling: 0.2087
+Hard-sphere engine validated.
+Figure saved: figures/toolbox_hard_spheres_nvt.png

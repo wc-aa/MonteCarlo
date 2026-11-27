@@ -1,0 +1,11 @@
+1D Ising model (J = 1.0, T = 1.5):
+  <E>/N exact (transfer matrix): -0.5828 J
+  <E>/N Monte Carlo:             -0.5921 +/- 0.0051 J
+  Relative error:                1.59%
+2D Ising model (Onsager and Yang):
+  Onsager T_c: 2.2692 J / k_B
+  Spontaneous magnetization at T=1.8 (< T_c): 0.9569
+  Spontaneous magnetization at T=2.5 (> T_c): 0.0000
+1D and 2D Ising models validated.
+  1D scan, k_B T/J = 0.75-4.0: largest deviation = 2.2 standard errors
+Figure saved: figures/toolbox_ising_1d_2d.png

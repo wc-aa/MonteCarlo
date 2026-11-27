@@ -1,0 +1,7 @@
+Ergodicity / canonical sampling check (T = 1.5):
+  <x^2> ensemble: 1.5000 | <x^2> sampled: 1.5027
+  <U>   ensemble: 0.7500 | <U>   sampled: 0.7513
+  Acceptance rate: 56.4%
+  <U> deviation: 0.0013 (statistical error 0.0037)
+Convergence and ergodicity checked numerically.
+Figure saved: figures/toolbox_ergodicity_sampling.png

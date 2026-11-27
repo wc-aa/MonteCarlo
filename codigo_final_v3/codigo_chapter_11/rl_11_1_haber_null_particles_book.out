@@ -1,0 +1,7 @@
+K = 1e-06: corrected 1.036 +/- 0.013 (exact 1.057) | original 0.006 +/- 0.002 (exact 1.057, its own circular reference 0.005)
+K = 1e-05: corrected 3.356 +/- 0.037 (exact 3.375) | original 0.044 +/- 0.006 (exact 3.375, its own circular reference 0.053)
+K = 1e-04: corrected 7.697 +/- 0.038 (exact 7.719) | original 0.432 +/- 0.013 (exact 7.719, its own circular reference 0.448)
+K = 1e-03: corrected 13.832 +/- 0.035 (exact 13.813) | original 1.889 +/- 0.014 (exact 13.813, its own circular reference 1.942)
+K = 1e-02: corrected 19.809 +/- 0.053 (exact 19.834) | original 4.614 +/- 0.059 (exact 19.834, its own circular reference 4.605)
+K = 1e-01: corrected 24.469 +/- 0.060 (exact 24.494) | original 8.761 +/- 0.029 (exact 24.494, its own circular reference 8.807)
+Figure saved: figures/rl_11_1_haber.png

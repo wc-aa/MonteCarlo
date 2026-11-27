@@ -1,0 +1,9 @@
+Exact T_c of the square-lattice gas: k_B T_c/J = 0.567296
+k_B T/J = 0.35: max |Pi(N) - Pi(16 - N)| = 2.6e-18; ln[Pi(peak)/Pi(8)] = +9.041; maxima at N = 0 and 16
+k_B T/J = 0.45: max |Pi(N) - Pi(16 - N)| = 1.2e-17; ln[Pi(peak)/Pi(8)] = +5.908; maxima at N = 0 and 16
+k_B T/J = 0.60: max |Pi(N) - Pi(16 - N)| = 1.0e-16; ln[Pi(peak)/Pi(8)] = +2.704; maxima at N = 0 and 16
+k_B T/J = 1.00: max |Pi(N) - Pi(16 - N)| = 1.1e-15; ln[Pi(peak)/Pi(8)] = +0.000; maxima at N = 8 and 8
+Kelvin shift, theta =  0.0 deg: H = 4 -> -0.3000; H = 40 -> -0.0300; H = 80 -> -0.0150; H * shift = -1.2000 (constant)
+Kelvin shift, theta = 35.0 deg: H = 4 -> -0.2457; H = 40 -> -0.0246; H = 80 -> -0.0123; H * shift = -0.9830 (constant)
+Kelvin shift, theta = 60.0 deg: H = 4 -> -0.1500; H = 40 -> -0.0150; H = 80 -> -0.0075; H * shift = -0.6000 (constant)
+Figure saved: figures/fig_12_landscape_kelvin.png

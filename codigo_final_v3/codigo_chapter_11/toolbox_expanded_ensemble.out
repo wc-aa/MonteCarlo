@@ -1,0 +1,6 @@
+exact probability of lambda = 1 among the end states: 0.7685
+  direct sampling 0.9509; biased and reweighted 0.7729; biased, not reweighted 0.7729
+exact mean lambda 0.7492; direct 0.9307; reweighted 0.7535; not reweighted 0.6068
+passages between the end states in 1200000 steps: direct 9, biased 1075
+largest |P - P_exact|: direct 0.1230, biased and reweighted 0.0032
+Figure saved: figures/fig_11_expanded_ensemble.png

@@ -1,0 +1,6 @@
+Stiffness k0 = 1 -> k1 = 4; Delta F exact = (k_BT/2) ln 4 = 0.6931
+<W_F> = 0.8511 (>= Delta F); <W_R> = -0.5898 (>= -Delta F)
+Jarzynski forward  = 0.6947 | Jarzynski reverse = 0.6740 | BAR = 0.6927
+Weighted fit of ln[P_F(W)/P_R(-W)] on the common support (12 bins):
+  slope = 0.996 (beta = 1), zero crossing at W = 0.695
+Figure saved: figures/fig_13_crooks_bar.png

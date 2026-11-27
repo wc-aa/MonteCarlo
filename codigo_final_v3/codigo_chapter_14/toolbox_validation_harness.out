@@ -1,0 +1,12 @@
+check                       reference   estimate     error  status
+PIMC ring, <x^2>              0.50031    0.47545  1.69e-02  PASS
+VMC, zero variance            0.50000    0.50000  0.00e+00  PASS
+VMC helium, b = 0.2          -2.90372   -2.88055  1.63e-03  PASS
+bare DMC, Var(x)              1.00000    0.99305  5.00e-02  PASS
+guided DMC, hydrogen         -0.50000   -0.50014  5.27e-04  PASS
+PIMC staging, <x^2>           0.50031    0.49431  1.11e-02  PASS
+bosons, exchange              0.49982    0.46375  2.20e-02  PASS
+fixed node, two fermions      2.00000    2.00070  5.76e-04  PASS
+AFQMC dimer, ratio           -0.82417   -0.84457  2.75e-02  PASS
+neural ansatz, VMC            0.50000    0.50058  4.57e-04  PASS
+10 of 10 checks passed

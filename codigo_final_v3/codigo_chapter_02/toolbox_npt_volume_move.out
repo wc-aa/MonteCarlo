@@ -1,0 +1,4 @@
+NPT proposal from V = 150.0 to V' = 153.4:
+  P_acc = 0.3228 | Accepted: True
+Ideal-gas NPT chain (N = 10): <V> = 11.009, exact (N + 1) k_B T / P = 11
+NPT acceptance check completed.

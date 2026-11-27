@@ -1,0 +1,6 @@
+Deformed box matrix:
+[[1.         0.17320508]
+ [0.         0.8660254 ]]
+Elastic energy density (undeformed): 0.8717
+Elastic energy density (deformed):   1.7016
+OK: deforming the periodic box changes the elastic energy of the metamaterial.

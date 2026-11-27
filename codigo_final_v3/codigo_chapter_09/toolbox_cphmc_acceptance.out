@@ -1,0 +1,10 @@
+Ideal site: pKa_ref = 5, beta*DeltaU_env = 0
+3 x 10^5 steps per chain; errors from blocks of 1000 steps
+pH   exact     symmetric (0.5, 0.5)    asymmetric (0.8, 0.2)
+3.0   0.00990   0.00964 +/- 0.00031    0.01086 +/- 0.00059
+4.0   0.09091   0.08999 +/- 0.00084    0.09058 +/- 0.00146
+5.0   0.50000   0.49886 +/- 0.00094    0.49823 +/- 0.00187
+6.0   0.90909   0.90816 +/- 0.00082    0.90855 +/- 0.00061
+7.0   0.99010   0.98969 +/- 0.00031    0.99014 +/- 0.00021
+Fluxes at pH 6, symmetric: forward = 0.045454545455, reverse = 0.045454545455
+Fluxes at pH 6, asymmetric: forward = 0.072727272727, reverse = 0.072727272727

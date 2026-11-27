@@ -1,0 +1,18 @@
+Catalog k = [0.02, 0.05, 0.2, 0.7, 2.0], R = 2.97; 100000 direct steps
+frequencies observed    [0.0068, 0.0173, 0.0659, 0.236, 0.6741]
+frequencies k_i/R       [0.0067, 0.0168, 0.0673, 0.2357, 0.6734]
+mean wait observed / 1/R: 0.3387 / 0.3367
+survival at t = 1/R observed / exp(-1): 0.3698 / 0.3679
+rates x 10: identical event sequence: True; ratio of elapsed times: 10.000000
+two states (k_AB = 1.2, k_BA = 0.4), 20000 trajectories per time:
+  t = 0.25: P_B observed 0.2455, exact 0.2473
+  t = 0.50: P_B observed 0.4119, exact 0.4130
+  t = 1.00: P_B observed 0.5999, exact 0.5986
+  t = 2.00: P_B observed 0.7233, exact 0.7194
+  t = 4.00: P_B observed 0.7496, exact 0.7488
+  largest deviation 0.0039 (one standard error is about 0.0035)
+empty catalog: event None, waiting time inf (absorbing state detected)
+null events: acceptance 0.2964 (theory R/(M k_max) = 0.2970); accepted events per unit time 2.9510 (R = 2.97)
+null events: frequencies [0.0071, 0.0168, 0.0681, 0.2332, 0.6749]
+Figure saved: figures/fig_10_jump_process.png
+Figure saved: figures/fig_10_selection_clock.png

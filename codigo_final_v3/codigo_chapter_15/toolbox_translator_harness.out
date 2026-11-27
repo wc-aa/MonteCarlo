@@ -1,0 +1,26 @@
+Translator: max |Delta(beta U)| over four configurations
+  full energy, five engines with flexible bonds: 5.3e-15
+  nonbonded + torsion, six engines: 5.3e-15
+  (Cassandra exports a fixed bond, r0 = 1.52 A)
+Deliberate translation errors:
+  LAMMPS bond constant without the 1/2: 0.048 -> detected
+  GOMC torsion in kJ/mol, not kcal/mol: 6.65 -> detected
+  GROMACS sigma left in angstrom: 3.52e+12 -> detected
+Cross-cutting harness of Chapter 15:
+  Section 15.1.6: same unclipped insertion ratio in 4 conventions
+      8.9e-16 -> PASS
+  Section 15.2.7: <N_abs> at 25 bar vs exact
+      4.318 +/- 0.083 (4.390) -> PASS
+  Section 15.3.5: fragment-CBMC mu_ex vs quadrature
+      0.8655 +/- 0.0012 (0.8656) -> PASS
+  Section 15.4.5: GEMC mu_liquid = mu_vapor
+      -1.9535 / -1.9594 -> PASS
+  Section 15.5.5: coupled-decoupled CBMC <u_ext> vs quadrature
+      -0.9339 +/- 0.0056 (-0.9369) -> PASS
+  Section 15.6.3: <N> with full_energy; Delta F with frozen weights
+      7.701 +/- 0.033 (7.696); 2.8755 +/- 0.0088 (2.8931) -> PASS
+  Section 15.7.5: Ewald energy independent of alpha
+      8.0e-07 K -> PASS
+  Section 15.8.4: beta*U invariance (Equation 15.41)
+      5.3e-15 -> PASS
+8 of 8 checks passed

@@ -1,0 +1,15 @@
+Helium void fraction (BlockPockets): quadrature 0.1566;
+  Widom check with 2e5 points 0.1562 +/- 0.0009
+GCMC of methane at 300 K, 200 000 steps, block errors; exact model values:
+  P (bar)  Block   <N_abs> sim       exact   N_ex   q_st sim (K)    exact
+       5    yes   1.379 +/- 0.030   1.409  1.256  1305.7 +/-  8.7  1315.1
+       5     no   2.515 +/- 0.036   2.529  2.286  1379.3 +/-  7.2  1379.7
+       1    yes   0.333 +/- 0.004   0.331  0.301  1365.6 +/-  8.1  1358.6
+      25    yes   4.400 +/- 0.055   4.390  3.592  1179.5 +/- 10.2  1188.2
+     100    yes   8.421 +/- 0.091   8.424  4.798   997.6 +/- 18.7  1010.6
+     300    yes  12.168 +/- 0.088  12.087  1.817   809.1 +/- 18.1   847.3
+Exact excess isotherm with BlockPockets (bar: molecules per cell):
+  1:0.301  2:0.572  5:1.256  10:2.105  25:3.592  50:4.628
+  75:4.903  100:4.798  150:4.073  200:3.193  300:1.817
+Maximum of N_ex near 75 bar; q_st at infinite dilution = 1371.5 K
+Figure saved: figures/fig_15_raspa_porous_gcmc.png

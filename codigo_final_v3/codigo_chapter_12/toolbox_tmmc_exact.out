@@ -1,0 +1,8 @@
+Exact enumeration of 2^16 = 65536 configurations; ln Pi spans 6.04 units
+Visits per macrostate: min 67268, max 71802 (flat within a factor 1.07)
+Largest error of the reconstructed ln Pi(N): 0.0465
+Coexistence chemical potential by equal weights: -2.00015 (exact -2)
+Basin weights at mu = -2: N <= 8: 0.4987, N > 8: 0.5013
+Barrier between the basins, beta Delta F = ln[Pi(peak)/Pi(8)] = 5.908 (exact)
+Biased acceptance accumulated in C: largest error of ln Pi(N) = 6.019; spread of its ln Pi = 0.066
+Figure saved: figures/fig_12_tmmc.png

@@ -1,0 +1,5 @@
+Exact critical temperature Tc = 2.2692 J/kb
+L = 20, sweeps: 500 equilibration + 200 measurement, 40 temperatures, seed = 2026
+T = 1.50: E/N = -1.9485 (exact -1.9511); |M|/N = 0.9855 (exact 0.9865)
+T = 3.50: E/N = -0.6680 (exact -0.6601)
+elapsed 43 s

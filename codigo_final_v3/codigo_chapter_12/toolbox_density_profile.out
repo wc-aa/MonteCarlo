@@ -1,0 +1,7 @@
+Equation (12.3): A * integral of rho(z) dz against <N>
+    uniform set : 240.0000000000 against 240.0000000000
+    wall layer  : 240.0000000000 against 240.0000000000
+Bulk density N/V = 0.3125; mean rho(z) of the uniform set for z > 3: 0.3129
+Wall layer: rho(z) in the first bin = 4.039, 12.9 times the bulk value
+Deliberate error (bin volume V instead of A dz): integral gives 3.0000 against 240
+Figure saved: figures/fig_12_density_profile.png

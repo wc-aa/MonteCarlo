@@ -1,0 +1,9 @@
+V_A(x) = (x+1)^4 - 2(x+1)^2 -> V_B(x) = (x-1)^4 - 2(x-1)^2, k_BT = 1
+Delta F = 0 by symmetry
+2000 paths per protocol; Metropolis propagation of width 0.4 at each lambda
+stages x moves                 <W>  acceptance  -ln<exp(-W)> +/- block error
+  5 x 1                     21.0917      0.3851       +0.7146 +/- 0.0447
+ 50 x 2                      3.1468      0.4456       +0.4420 +/- 0.0425
+200 x 5                      0.8035      0.5697       +0.0160 +/- 0.0307
+ 50 x 2, loop index as width  2.0349      0.4298       +0.4949 +/- 0.0346
+Figure saved: figures/fig_13_alchemical.png

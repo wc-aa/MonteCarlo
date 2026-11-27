@@ -1,0 +1,7 @@
+Harmonic oscillator, k = m = 1, x0 = 1, p0 = 0, H0 = 0.500; 3000 steps
+  dt    Verlet max|dH|  Verlet final  Euler max|dH|  Verlet rev.  Euler rev.
+  0.05       3.125e-04    -1.548e-04      8.951e+02      3.2e-16   6.477e-01
+  0.10       1.250e-03    -1.237e-03      4.604e+12      8.1e-16   6.316e+00
+  0.20       5.000e-03    -3.357e-03      6.295e+50      6.8e-16   2.550e+03
+Verlet max|dH| ratio when dt doubles: 4.00 and 4.00 (order dt^2 -> 4)
+Figure saved: figures/fig_13_verlet_euler.png

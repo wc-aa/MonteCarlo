@@ -1,0 +1,11 @@
+Sensitivity of an Arrhenius rate at 500 K (prefactor 1e13 s^-1, barrier 0.80 eV)
+deltaE = -0.10 eV   k/k_ref =     10.18
+deltaE = -0.05 eV   k/k_ref =     3.191
+deltaE = +0.00 eV   k/k_ref =         1
+deltaE = +0.05 eV   k/k_ref =    0.3133
+deltaE = +0.10 eV   k/k_ref =   0.09818
+
+Detailed-balance ratio k_AB/k_BA for E_B - E_A = 0.10 eV: 0.098185
+Cycle k+ = 1, k- = 1: stationary distribution [0.333333 0.333333 0.333333], current J = 0.000000
+Cycle k+ = 4, k- = 1: stationary distribution [0.333333 0.333333 0.333333], current J = 1.000000
+Figure saved: figures/fig_10_rates_balance.png

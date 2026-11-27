@@ -1,0 +1,15 @@
+System of N = 50 particles in a divided box:
+  Total number of microstates: 2^50 = 1.1259e+15
+  Most probable macrostate: n_L = 25, n_R = 25
+  Maximum multiplicity Omega_max: 1.2641e+14
+  Equilibrium probability:        11.23%
+  Maximum entropy S/k_B:          32.47
+Statistical check completed successfully.
+  N =   10: P(n_L = N/2) = 0.2461, Gaussian (1.24): 0.2523, std of n_L/N = 0.1581
+  N =   50: P(n_L = N/2) = 0.1123, Gaussian (1.24): 0.1128, std of n_L/N = 0.0707
+  N =  500: P(n_L = N/2) = 0.0357, Gaussian (1.24): 0.0357, std of n_L/N = 0.0224
+  N =    10: ln Omega(N/2) / (N ln 2) = 0.7977
+  N =    50: ln Omega(N/2) / (N ln 2) = 0.9369
+  N =  1000: ln Omega(N/2) / (N ln 2) = 0.9947
+  N = 10000: ln Omega(N/2) / (N ln 2) = 0.9993
+Figure saved: figures/toolbox_microstate_counting.png

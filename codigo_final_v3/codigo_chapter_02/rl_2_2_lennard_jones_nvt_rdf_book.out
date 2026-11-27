@@ -1,0 +1,5 @@
+N = 256, rho* = 0.85, T* = 1.0, r_c = 2.5, sweeps = 2000 + 4000, seed = 2026
+max displacement = 0.116 sigma, acceptance = 0.396
+U/N (truncated) = -5.375 +/- 0.004 (naive SE); tail correction = -0.455
+first peak: g = 2.76 at r = 1.075 sigma; g(r < 0.8 sigma) max = 0.000
+elapsed 71 s

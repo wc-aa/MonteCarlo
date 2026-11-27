@@ -1,0 +1,4 @@
+kernel  acceptance  hist. error  basin changes  tau_int(sign x)  N/tau_int
+local       0.7491       0.0557            978           2525.5        158
+mixed       0.7483       0.0095          15892             25.9      15468
+Figure saved: figures/fig_13_double_well_mixing.png

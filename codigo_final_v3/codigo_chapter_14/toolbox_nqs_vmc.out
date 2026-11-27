@@ -1,0 +1,6 @@
+Neural ansatz ln Psi = -beta x^2 + sum_j v_j tanh(w_j x + b_j) + d, 4 hidden;
+1D harmonic oscillator; 80 iterations of 3000 Metropolis steps; all parameters
+Envelope beta: start 0.15, final 0.4957, last 10 0.4947 (exact 0.5)
+Energy, mean of the last 10 iterations: 0.5001 (exact 0.5)
+Norm of the hidden output weights sum|v_j|: initial 0.2801, last 10 0.2821
+Figure saved: figures/fig_14_nqs_vmc.png

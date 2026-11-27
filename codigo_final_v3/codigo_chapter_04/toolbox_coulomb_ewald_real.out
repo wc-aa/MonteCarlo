@@ -1,0 +1,14 @@
+Coulomb versus real-space Ewald (cutoff r_c = 1.2 nm, alpha = 2.8 nm^-1):
+r (nm)   | Coulomb (kJ/mol)       | Ewald real (kJ/mol)    | erfc(alpha*r)       
+------------------------------------------------------------------------------
+0.28     | -496.20                | -132.7528              | 2.675409e-01        
+0.50     | -277.87                | -13.2585               | 4.771488e-02        
+0.80     | -173.67                | -0.2667                | 1.535769e-03        
+1.15     | -120.81                | -0.0006                | 5.269355e-06        
+1.20     | -115.78                | -0.0002                | 2.016561e-06        
+1.50     | -92.62                 | -0.0000                | 2.855494e-09        
+Real-space Ewald damping checked.
+  erfc(alpha r_c) for alpha = 2.0: 6.89e-04
+  erfc(alpha r_c) for alpha = 2.8: 2.02e-06
+  erfc(alpha r_c) for alpha = 3.5: 2.86e-09
+Figure saved: figures/toolbox_coulomb_ewald_real.png

@@ -1,0 +1,8 @@
+                        empty     A        B      largest error
+exact, Eq. (12.72)    0.2447   0.5446   0.2106
+symmetric proposal    0.2442   0.5437   0.2121    0.0014
+inherited, no factor  0.3936   0.4379   0.1686    0.1488
+inherited + factor    0.2437   0.5455   0.2107    0.0010
+Distribution with both activities divided by 2 (mu shifted by -k_BT ln 2): 0.3932   0.4376   0.1692
+Selectivity x_A/x_B: exact 2.586; symmetric 2.564; inherited 2.598
+Figure saved: figures/fig_12_three_state.png

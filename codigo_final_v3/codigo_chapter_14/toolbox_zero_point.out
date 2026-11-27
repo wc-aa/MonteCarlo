@@ -1,0 +1,10 @@
+Harmonic oscillator (hbar = m = omega = 1) at beta = 6.0; ring of P = 32 beads
+100000 sweeps of bead moves plus a rigid shift; second half kept
+Variance of x
+  classical Boltzmann, 1/beta          0.166667
+  PIMC beads                           0.504230 +/- 0.006868
+  exact for the ring of P = 32         0.500313
+  continuum, (1/2) coth(beta/2)        0.502485
+  ground state (T = 0)                 0.500000
+Acceptance: bead moves 68.89%, rigid shift 56.38%
+Figure saved: figures/fig_14_zero_point.png

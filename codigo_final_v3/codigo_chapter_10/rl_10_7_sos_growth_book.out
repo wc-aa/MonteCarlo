@@ -1,0 +1,18 @@
+Self-test passed: deposited mass = number of deposition events; hops conserve mass
+random deposition : w at 1, 10, 100 ML = 0.954, 3.339, 10.165 (+/- 0.186); effective exponent (2-100 ML) 0.503
+                    exact sqrt(F t (1 - 1/L)) at 1, 10, 100 ML = 0.961, 3.347, 9.961; largest deviation over 18 thicknesses 1.3 standard errors (16 replicas)
+Hops only, L = 8, 400000 events (first half discarded): distribution of height differences d
+      d    exact    KMC, time-weighted   KMC, event-weighted
+      0   0.2639   0.2643               0.2377
+      1   0.1582   0.1595               0.1647
+      2   0.0926   0.0929               0.0961
+      3   0.0530   0.0529               0.0550
+      4   0.0297   0.0296               0.0308
+      5   0.0163   0.0161               0.0168
+     largest |difference| for |d| <= 8: time-weighted 0.0013, event-weighted 0.0261; mass 160 = 160
+k_h = 10          : w at 1, 10, 100 ML = 0.939, 2.679, 5.738 (+/- 0.250); effective exponent (2-100 ML) 0.338
+k_h = 100         : w at 1, 10, 100 ML = 1.002, 3.345, 3.696 (+/- 0.131); effective exponent (2-100 ML) 0.240
+k_h = 1000        : w at 1, 10, 100 ML = 1.090, 3.534, 5.792 (+/- 0.455); effective exponent (2-100 ML) 0.313
+Equilibrium roughness of the SOS ring, L = 128, beta E_nn = 1 (20000 exact samples): w_eq = 9.07
+Figure saved: figures/rl_10_7_sos_growth.png
+Total running time: 559 s

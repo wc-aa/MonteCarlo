@@ -1,0 +1,17 @@
+Peng-Robinson methane at 300 K:
+   P (bar)      Z        phi
+      0.1  0.99978  0.99978
+      1.0  0.99783  0.99783
+     10.0  0.97860  0.97865
+     50.0  0.90183  0.90137
+    100.0  0.83389  0.82299
+    200.0  0.81142  0.72266
+0.1 bar: ln phi = -2.1753e-04; virial limit B P/(RT) = -2.1755e-04
+100 bar, Delta U = -450 K: ln(ratio) = 1.231101, acceptance = 1.000000
+  spread of ln(ratio) over the four conventions: 8.9e-16
+100 bar, Delta U = +900 K: ln(ratio) = -3.268899, acceptance = 0.038048
+  spread of ln(ratio) over the four conventions: 8.9e-16
+Inputs at 100 bar: phi = 0.8230; Lambda = 0.2517 A
+  mu_GOMC = -1866.34 K; mu_LAMMPS = -6.1764 kcal/mol;
+  mu_Cassandra = -25.8420 kJ/mol
+Figure saved: figures/fig_15_reservoir_conventions.png

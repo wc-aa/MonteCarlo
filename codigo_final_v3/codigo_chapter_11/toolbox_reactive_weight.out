@@ -1,0 +1,6 @@
+Reaction A + B <-> C + D, N0 = (18, 12, 3, 5), K = 4
+allowed extents: -3 ... 12
+largest |ln R(x -> x+1) + ln R(x+1 -> x)|: 0.0e+00
+mean extent: exact 8.2877, Monte Carlo 8.2934, without factorials 11.6706
+largest |P_MC - P_exact|: 0.0018; without factorials: 0.7474
+Figure saved: figures/fig_11_reactive_weight.png

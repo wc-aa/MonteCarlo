@@ -1,0 +1,7 @@
+Invariants (L = 8, E_nn = 0.25, 3000 events checked one by one): largest difference between local update and global rebuild 0.0e+00; particles 39 = adsorptions - desorptions 39
+Langmuir check, hops                     theta = 0.4986 +/- 0.0033
+E_nn = 0.25, hops (detailed balance)     theta = 0.6561 +/- 0.0031
+E_nn = 0.25, no hops                     theta = 0.6552 +/- 0.0037
+E_nn = 0.25, original hop rule           theta = 0.6499 +/- 0.0040
+Langmuir value: 0.5000
+Figure saved: figures/rl_10_2_ads_des_diff.png

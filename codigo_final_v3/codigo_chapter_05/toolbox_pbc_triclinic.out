@@ -1,0 +1,6 @@
+Cell matrix H:
+ [[10.    5.    0.  ]
+ [ 0.    8.66  0.  ]
+ [ 0.    0.   10.  ]]
+LJ energy: 224.0000
+Sheared cell: |dr| from rounding = 6.1984, true minimum image = 3.4670

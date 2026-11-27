@@ -1,0 +1,17 @@
+tau_int = 16.167; M = 240000; M_eff = M/(2 tau_int) = 7423
+Naive standard error: 0.00600; Equation (12.104): 0.03410 (ratio 5.69)
+block size  blocks   standard error
+        1   240000   0.00600
+        2   120000   0.00835
+        4    60000   0.01155
+        8    30000   0.01570
+       16    15000   0.02066
+       32     7500   0.02572
+       64     3750   0.02955
+      128     1875   0.03150
+      256      937   0.03248
+      512      468   0.03270
+     1024      234   0.03475
+     2048      117   0.03627
+Plateau (median of the four largest blocks): 0.03372, 0.99 times the prediction
+Figure saved: figures/fig_12_blocks.png

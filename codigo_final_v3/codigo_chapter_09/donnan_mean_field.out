@@ -1,0 +1,11 @@
+Ideal Donnan, X = 0.1
+c_s      c_plus    c_minus   Phi       pH_in-pH_res
+ 0.0010   0.10001   0.00001  -4.60527    -2.00004
+ 0.0100   0.10099   0.00099  -2.31244    -1.00428
+ 0.1000   0.16180   0.06180  -0.48121    -0.20899
+ 1.0000   1.05125   0.95125  -0.04998    -0.02171
+Charge regulation: pH_res = 5, pKa = 5, C_A = 0.1
+c_s = 0.005: alpha = 0.19471, pH_in = 4.38343
+c_s = 0.020: alpha = 0.32323, pH_in = 4.67907
+c_s = 0.200: alpha = 0.47068, pH_in = 4.94901
+Figure saved: figures/fig_9_donnan_regulation.png

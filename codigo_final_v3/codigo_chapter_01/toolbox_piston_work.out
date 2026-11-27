@@ -1,0 +1,5 @@
+Isothermal compression of 1 mol at T = 298.15 K:
+  Reversible work:   1718.28 J
+  Irreversible work: 2478.96 J
+  Dissipated work:   760.67 J
+Physical check completed: W_irrev >= W_rev.

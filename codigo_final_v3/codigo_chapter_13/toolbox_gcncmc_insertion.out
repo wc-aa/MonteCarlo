@@ -1,0 +1,10 @@
+2D Lennard-Jones fluid: N = 8, L = 5.0, density 0.320, k_BT = 1.2
+Activity z = 1.0; z V/(N + 1) = 2.778
+Soft-core check: U(r = 1.1, lambda = 1) - U_LJ(1.1) = 0.0e+00
+  U(r = 0, lambda = 0.5) = 24.000 (finite)
+protocol          acceptance  median W  fraction W > 10  pair evaluations
+instantaneous          0.327     33.73            0.573                 8
+GCNCMC,  5 steps       0.340     27.15            0.607               800
+GCNCMC, 15 steps       0.553      1.00            0.327              2400
+GCNCMC, 30 steps       0.613      0.31            0.193              4800
+Figure saved: figures/fig_13_gcncmc_insertion.png

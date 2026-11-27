@@ -1,0 +1,19 @@
+WCA fluid: M = 200, rho* = 0.3, L = 8.736, displacement acceptance 0.71, 100 frames
+
+Chain of N = 3 beads:
+   k       beta mu_ex  rel. std of W  eff. samples  zero weights
+   1    4.964 +- 0.073            10.1         192.3        0.7555
+   2    4.886 +- 0.051             6.5         461.4        0.5333
+   5    4.945 +- 0.039             4.5         937.5        0.3630
+  10    4.920 +- 0.031             3.9        1230.8        0.3347
+  20    5.001 +- 0.033             3.6        1400.5        0.3366
+
+Chain of N = 10 beads:
+   k       beta mu_ex  rel. std of W  eff. samples  zero weights
+   1   not determined          141.4           1.0        0.9983
+   2   not determined          140.2           1.0        0.9466
+   5   16.297 +- 0.546            77.6           3.3        0.5149
+  10   16.804 +- 0.291            32.1          19.4        0.3560
+  20   16.916 +- 0.317            37.2          14.4        0.3431
+Figure saved: figures/toolbox_cbmc_growth.png
+elapsed 95 s

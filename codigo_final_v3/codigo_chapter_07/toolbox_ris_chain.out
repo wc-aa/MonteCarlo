@@ -1,0 +1,13 @@
+<cos phi> = 0.0686   Flory C_inf = 2.297
+
+ n bonds      C_n simulated  C_n exact
+       5      1.815 +- 0.014      1.816
+      10      2.068 +- 0.021      2.052
+      20      2.179 +- 0.025      2.174
+      50      2.261 +- 0.028      2.248
+     100      2.279 +- 0.029      2.273
+     200      2.301 +- 0.030      2.285
+     400      2.320 +- 0.030      2.291
+
+All-trans chain, 20 bonds: R = 16.3328, expected n cos(theta/2) = 16.3328
+Figure saved: figures/toolbox_ris_chain.png

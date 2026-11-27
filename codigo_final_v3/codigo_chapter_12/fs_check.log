@@ -1,0 +1,8 @@
+T=0.48 L=24 empty: 0.0321 (seeds 0.0335, 0.0306) exact 0.0331
+T=0.48 L=96 empty: 0.0330 (seeds 0.0329, 0.0331) exact 0.0331
+T=0.52 L=24 empty: 0.0588 (seeds 0.0590, 0.0585) exact 0.0604
+T=0.52 L=96 empty: 0.0601 (seeds 0.0593, 0.0609) exact 0.0604
+
+real	5m19.787s
+user	5m15.455s
+sys	0m0.782s

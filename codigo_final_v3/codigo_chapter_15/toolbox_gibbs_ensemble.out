@@ -1,0 +1,11 @@
+Decoded towhee_input probabilities
+  (pmvol, pm2boxcbswap, pmcb, pmtracm, pmrotate):
+  0.01  0.29  0.20  0.25  0.25
+GEMC-NVT of the mean-field fluid at T = 0.95 (T_c = 1.250)
+  rho_liquid = 2.0901 +/- 0.0013   exact 2.1057
+  rho_vapor  = 0.1961 +/- 0.0019   exact 0.1964
+  P_liquid   = 0.1414 +/- 0.0042   P_vapor = 0.1465 +/- 0.0011
+  exact P = 0.1470
+  mu_liquid  = -1.9538 +/- 0.0020   mu_vapor = -1.9539 +/- 0.0055
+  exact mu = -1.9512
+Figure saved: figures/fig_15_gibbs_ensemble.png

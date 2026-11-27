@@ -1,0 +1,13 @@
+Fragment CBMC against exact quadrature (beta = 1, kappa_dih = 10)
+  k_intra  <U_inter> sim     exact   mu_ex CBMC        exact   acc.  sd(W)/W
+       8  0.6119+/-0.0030 0.6175   0.8545+/-0.0010 0.8553  0.888  0.201
+      80  0.6379+/-0.0030 0.6387   0.8645+/-0.0011 0.8656  0.888  0.194
+     800  0.6405+/-0.0026 0.6408   0.8679+/-0.0010 0.8667  0.888  0.194
+Naive uniform insertion:
+  k_intra   mu_ex naive        sd(w)/w
+       8   0.870 +/- 0.013    2.62
+      80   0.939 +/- 0.047    9.38
+     800   0.758 +/- 0.140    28.05
+U_frag counted twice (k_intra = 80):
+  <U_intra> = 0.5026 +/- 0.0037; exact 1.0011
+Figure saved: figures/fig_15_fragment_cbmc.png

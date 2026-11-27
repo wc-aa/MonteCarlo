@@ -1,0 +1,9 @@
+2A <-> A2, K° = 12.0, V c° = 40.0, N_A(0) = 30, N_A2(0) = 2
+largest |ln R+ (x) + ln R- (x+1)|: 0.0e+00; Equations (11.39)-(11.40) against Equation (11.44): 2.5e-14
+mean extent: exact 11.6052, Monte Carlo 11.6080; largest |dP| 0.0010
+dilution scan: V c°   dimer fraction exact   Monte Carlo   volume factor omitted
+                   5                 0.9249        0.9251                  0.9712
+                  20                 0.8542        0.8541                  0.9712
+                  80                 0.7302        0.7300                  0.9712
+                 320                 0.5368        0.5366                  0.9712
+Figure saved: figures/fig_11_dimerization.png

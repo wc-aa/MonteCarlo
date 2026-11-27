@@ -1,0 +1,10 @@
+2D lattice gas without interactions (Langmuir limit):
+  Chemical potential mu      = 0.40
+  Langmuir coverage theta    = 0.5987
+  Simulated coverage theta   = 0.5976
+  Absolute difference        = 0.0011
+2D lattice gas with attraction (epsilon = 0.5):
+  Simulated coverage theta   = 0.5016
+2D lattice gas validated.
+  epsilon = 2.0: theta at mu - mu_coex = -0.4, 0, +0.4: 0.018, 0.043, 0.982
+Figure saved: figures/toolbox_lattice_gas_2d.png

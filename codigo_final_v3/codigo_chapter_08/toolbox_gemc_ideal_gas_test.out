@@ -1,0 +1,14 @@
+transfer: log R forward + log R reverse = -4.4e-16
+volume (log V1/V2): log R forward + log R reverse = -3.3e-15
+Figure saved: figures/toolbox_gemc_ideal_gas_test.png
+correct engine: <N1> = 9.982 (exact 10.0), <V1/V> = 0.4993 (exact 0.5)
+   max |P(N1) - 1/(N+1)| = 0.0020
+   block analysis of <N1>:  block size   error
+                                    1   0.021  (80000 blocks)
+                                   10   0.054  (8000 blocks)
+                                  100   0.072  (800 blocks)
+                                  500   0.075  (160 blocks)
+                                 2000   0.085  (40 blocks)
+                                 4000   0.072  (20 blocks)
+no occupancy factor: P(N1 = 0 or N) = 0.945 (exact 0.095)
+wrong Jacobian: P(V1/V < 0.02 or V1/V > 0.98) = 0.966 (exact 0.040)

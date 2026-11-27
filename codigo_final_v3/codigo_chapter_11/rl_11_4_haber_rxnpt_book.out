@@ -1,0 +1,28 @@
+(a) Ideal gas: x_NH3 from Rx-NPT, exact finite-system value, macroscopic mass action
+    T = 673 K, P =   100 bar: 0.2501 +/- 0.0018 | exact 0.2490 | mass action 0.2474 | reaction acceptance 0.788
+    T = 673 K, P =   200 bar: 0.3586 +/- 0.0035 | exact 0.3613 | mass action 0.3590 | reaction acceptance 0.783
+    T = 673 K, P =   300 bar: 0.4288 +/- 0.0024 | exact 0.4310 | mass action 0.4283 | reaction acceptance 0.773
+    T = 673 K, P =   500 bar: 0.5210 +/- 0.0019 | exact 0.5178 | mass action 0.5146 | reaction acceptance 0.754
+    T = 673 K, P =   700 bar: 0.5707 +/- 0.0016 | exact 0.5723 | mass action 0.5687 | reaction acceptance 0.744
+    T = 673 K, P =  1000 bar: 0.6260 +/- 0.0027 | exact 0.6264 | mass action 0.6225 | reaction acceptance 0.724
+    T = 773 K, P =   100 bar: 0.1062 +/- 0.0014 | exact 0.1038 | mass action 0.1031 | reaction acceptance 0.758
+    T = 773 K, P =   200 bar: 0.1757 +/- 0.0018 | exact 0.1758 | mass action 0.1747 | reaction acceptance 0.782
+    T = 773 K, P =   300 bar: 0.2300 +/- 0.0021 | exact 0.2302 | mass action 0.2288 | reaction acceptance 0.787
+    T = 773 K, P =   500 bar: 0.3055 +/- 0.0016 | exact 0.3094 | mass action 0.3075 | reaction acceptance 0.788
+    T = 773 K, P =   700 bar: 0.3653 +/- 0.0031 | exact 0.3658 | mass action 0.3635 | reaction acceptance 0.782
+    T = 773 K, P =  1000 bar: 0.4265 +/- 0.0023 | exact 0.4272 | mass action 0.4245 | reaction acceptance 0.775
+(b) Single-site Lennard-Jones: x_NH3, number density, acceptances
+    T = 673 K, P =   100 bar: 0.2696 +/- 0.0023 (ideal 0.2490, ratio 1.083) | density 0.00106 A^-3 (ideal gas 0.00108) | acceptance displacement 0.87, reaction 0.570, volume 0.86
+    T = 673 K, P =   200 bar: 0.4196 +/- 0.0022 (ideal 0.3613, ratio 1.161) | density 0.00216 A^-3 (ideal gas 0.00215) | acceptance displacement 0.74, reaction 0.387, volume 0.86
+    T = 673 K, P =   300 bar: 0.5382 +/- 0.0055 (ideal 0.4310, ratio 1.249) | density 0.00349 A^-3 (ideal gas 0.00323) | acceptance displacement 0.60, reaction 0.239, volume 0.84
+    T = 673 K, P =   500 bar: 0.7441 +/- 0.0060 (ideal 0.5178, ratio 1.437) | density 0.00719 A^-3 (ideal gas 0.00538) | acceptance displacement 0.41, reaction 0.059, volume 0.78
+    T = 673 K, P =   700 bar: 0.9512 +/- 0.0014 (ideal 0.5723, ratio 1.662) | density 0.02077 A^-3 (ideal gas 0.00753) | acceptance displacement 0.32, reaction 0.000, volume 0.64
+    T = 673 K, P =  1000 bar: 0.9843 +/- 0.0084 (ideal 0.6264, ratio 1.571) | density 0.02387 A^-3 (ideal gas 0.01076) | acceptance displacement 0.40, reaction 0.000, volume 0.60
+    T = 773 K, P =   100 bar: 0.1122 +/- 0.0013 (ideal 0.1038, ratio 1.081) | density 0.00092 A^-3 (ideal gas 0.00094) | acceptance displacement 0.90, reaction 0.590, volume 0.88
+    T = 773 K, P =   200 bar: 0.2005 +/- 0.0014 (ideal 0.1758, ratio 1.141) | density 0.00182 A^-3 (ideal gas 0.00187) | acceptance displacement 0.81, reaction 0.462, volume 0.86
+    T = 773 K, P =   300 bar: 0.2759 +/- 0.0009 (ideal 0.2302, ratio 1.199) | density 0.00268 A^-3 (ideal gas 0.00281) | acceptance displacement 0.73, reaction 0.350, volume 0.85
+    T = 773 K, P =   500 bar: 0.4160 +/- 0.0045 (ideal 0.3094, ratio 1.345) | density 0.00456 A^-3 (ideal gas 0.00468) | acceptance displacement 0.58, reaction 0.187, volume 0.83
+    T = 773 K, P =   700 bar: 0.5497 +/- 0.0057 (ideal 0.3658, ratio 1.503) | density 0.00675 A^-3 (ideal gas 0.00656) | acceptance displacement 0.43, reaction 0.084, volume 0.80
+    T = 773 K, P =  1000 bar: 0.7272 +/- 0.0155 (ideal 0.4272, ratio 1.702) | density 0.01085 A^-3 (ideal gas 0.00937) | acceptance displacement 0.34, reaction 0.018, volume 0.75
+Figure saved: figures/rl_11_4_haber_rxnpt.png
+Total running time: 627 s

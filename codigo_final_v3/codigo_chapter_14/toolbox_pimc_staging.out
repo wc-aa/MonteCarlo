@@ -1,0 +1,6 @@
+Harmonic oscillator, beta = 6.0, P = 32 beads; 20000 sweeps per method
+                      <x^2> per bead        tau_int of the centroid
+  local moves        0.50651 +/- 0.03334       332.75 sweeps
+  staging, L = 8     0.48761 +/- 0.00631        12.84 sweeps
+Exact for the ring of P = 32: 0.50031; continuum (1/2) coth(beta/2): 0.50248
+Figure saved: figures/fig_14_pimc_staging.png

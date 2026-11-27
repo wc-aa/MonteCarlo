@@ -1,0 +1,24 @@
+Part 1. <R^2> against exact enumeration
+  n    exact            pivot        reptation
+  8  19.0128   19.0397 +- 0.0415   19.0745 +- 0.0610
+ 12  34.1870   34.3405 +- 0.0881   34.1214 +- 0.1767
+
+Part 2. Integrated autocorrelation time of R^2 (attempted moves) and CPU cost
+   n  acc piv   tau piv  acc rep    tau rep  us/att piv  us/att rep
+  25    0.510       5.0    0.893         56        25.2        0.70
+  50    0.448       6.9    0.882        230        28.8        0.64
+ 100    0.395       7.4    0.883       1132        33.6        0.67
+ 200    0.348       9.1    0.882       4904        40.5        0.63
+tau ~ n^z:  z = 0.27 (pivot),  z = 2.17 (reptation)
+
+Part 3. Flory exponent from the pivot algorithm
+n =   25: <R^2> =      99.55 +- 0.45
+n =   50: <R^2> =     275.98 +- 1.49
+n =  100: <R^2> =     781.78 +- 4.53
+n =  200: <R^2> =    2162.81 +- 13.83
+n =  400: <R^2> =    6180.66 +- 44.73
+n =  800: <R^2> =   17601.03 +- 134.18
+local slopes 2nu(n): 1.471 1.502 1.468 1.515 1.510
+fit n = 100-800:  2nu = 1.498  ->  nu = 0.749   (exact 3/4)
+Figure saved: figures/rl_pivot_vs_reptation.png
+elapsed 79 s

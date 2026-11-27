@@ -1,0 +1,8 @@
+Bare DMC, V(x) = x^2/2 (E_0 = 1/2); branching weight e^{-dtau (V - E_ref)}
+2000 target walkers, dtau = 0.01, 3000 steps, feedback 0.2; second half kept
+Projected energy E_T:  0.495375 +/- 0.005295
+Mixed estimator <V>:   0.496885 +/- 0.003173
+Variance of the walker positions: 0.9938
+  (phi_0, the amplitude: 1.0000; |phi_0|^2, the quantum density: 0.5000)
+Final population: 2007 (target 2000)
+Figure saved: figures/fig_14_dmc_bare.png

@@ -1,0 +1,5 @@
+Ising 2D (T = 1.8 < T_c): <E>/N = -1.8437 | |<M>| = 0.9492
+Ising 2D (T = 3.0 > T_c): <E>/N = -0.8486 | |<M>| = 0.3084
+2D Ising test passed.
+  final configurations: |M|/N = 0.98 (T = 1.8), 0.50 (T = 3.0); std of |M|/N over the sweeps: 0.059 and 0.206
+Figure saved: figures/toolbox_ising_2d.png
