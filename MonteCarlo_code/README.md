@@ -1,6 +1,6 @@
-# Book code: Monte Carlo simulation methods in chemistry and physics
+﻿# Book code: Monte Carlo simulation methods in chemistry and physics
 
-Code annex of the book: the Toolbox and Reference Laboratory scripts of Chapters 1–15,
+Code annex of the book: the Toolbox and Reference Laboratory scripts of Chapters 1â€“15,
 the modules they import, and the other scripts that the book cites.
 Each folder `codigo_chapter_NN` holds the scripts of Chapter NN, their reference terminal
 outputs (`*.out`), the data files that the book figures are redrawn from (`*.csv`, `*.npz`,
@@ -19,7 +19,7 @@ SciPy 1.18, and matplotlib 3.11.
 Run each script from inside its chapter folder, because the scripts import helper modules
 of the same folder (for example `mcbook_style.py`):
 
-    cd codigo_chapter_07
+    cd Chapter07
     python toolbox_ideal_chains.py
 
 The scripts that have a `.out` file use fixed seeds, so a run reproduces the numbers of that
